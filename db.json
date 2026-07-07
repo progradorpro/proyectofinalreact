@@ -1,0 +1,68 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "password": "admin",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "Test Client",
+      "email": "client@example.com",
+      "password": "password",
+      "role": "cliente"
+    },
+    {
+      "name": "Alejandro Gómez Mesa",
+      "email": "alejandrogomezmesa1@gmail.com",
+      "password": "12345",
+      "phone": "3246102309",
+      "address": "",
+      "role": "cliente",
+      "id": "M4RWJID08Co"
+    },
+    {
+      "name": "Alejandro Gómez Mesa",
+      "email": "test1@gmail.com",
+      "password": "123",
+      "phone": "3246102309",
+      "address": "",
+      "role": "cliente",
+      "id": "Y2mWCZ6TaMY"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Laptop Pro 15",
+      "price": 1299.99,
+      "description": "Powerful laptop for professionals with 16GB RAM and 512GB SSD.",
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": "2",
+      "name": "Wireless Noise Cancelling Headphones",
+      "price": 249.5,
+      "description": "Premium over-ear headphones with active noise cancellation and 30-hour battery life.",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": "3",
+      "name": "Smartphone X",
+      "price": 899,
+      "description": "Latest generation smartphone with advanced camera system.",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": "4",
+      "name": "Smartwatch Series 5",
+      "price": 199.99,
+      "description": "Fitness tracking smartwatch with heart rate monitor.",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=600&auto=format&fit=crop"
+    }
+  ],
+  "orders": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
